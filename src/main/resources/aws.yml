@@ -1,0 +1,5 @@
+aws:
+  region: ${AWS_S3_BUCKET:ap-south-2}
+  accessKey: ${AWS_ACCESS_KEY:AKIAWCQS6C24XS7BD6TQ}
+  secretKey: ${AWS_SECRET_KEY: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}
+  s3BucketName: ${AWS_S3_BUCKET:vedha-bucket-s3}

@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: Spring-Boot-S3
+  output:
+    ansi:
+      enabled: always
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  info:
+    env:
+      enabled: true
+    java:
+      enabled: true
+    build:
+      enabled: true
+    git:
+      enabled: true
+  endpoint:
+    health:
+      show-details: always
